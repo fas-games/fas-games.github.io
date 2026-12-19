@@ -1,0 +1,8 @@
+:HL["/_next/static/css/39a8d216a5df361b.css","style"]
+:HL["/_next/static/css/999670f13679ebc0.css","style"]
+:HL["/fas180.png","image"]
+:HL["/new-beginning.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"path","t":"oc","k":"","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":393328,"c":"$Q2"}]]
+0:{"b":"drcY3KrKynDMMtYFGNWc_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
