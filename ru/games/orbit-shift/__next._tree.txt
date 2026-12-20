@@ -1,10 +1,10 @@
 :HL["/_next/static/css/39a8d216a5df361b.css","style"]
-:HL["/_next/static/css/999670f13679ebc0.css","style"]
-:HL["/fas180.png","image"]
-:HL["/space-small.webp","image",{"fetchPriority":"high","media":"(max-width:740px)"}]
-:HL["/space.webp","image",{"fetchPriority":"high","media":"(min-width:741px)"}]
-:HL["/orbit.webp","image"]
+:HL["/_next/static/css/fbf6e17d877eb064.css","style"]
+:HL["/assets/brand/fas-logo-180.png","image"]
+:HL["/assets/games/orbit-shift/backgrounds/genesis-small.webp","image",{"fetchPriority":"high","media":"(max-width:740px)"}]
+:HL["/assets/games/orbit-shift/backgrounds/genesis.webp","image",{"fetchPriority":"high","media":"(min-width:741px)"}]
+:HL["/assets/games/orbit-shift/icons/app-icon.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"path","t":"oc","k":"games/orbit-shift","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ru","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":393328,"c":"$Q2"}]]
-0:{"b":"drcY3KrKynDMMtYFGNWc_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"rgZBXkJ4N_lQSvNc2vtRx","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
